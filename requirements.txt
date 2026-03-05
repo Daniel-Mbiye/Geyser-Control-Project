@@ -1,0 +1,7 @@
+fastapi
+uvicorn
+sqlalchemy[asyncio]
+asyncpg
+paho-mqtt==1.6.1
+asyncio-mqtt
+pydantic
